@@ -5,22 +5,22 @@
 class Tenetx < Formula
   desc "Secure your AI coding agents — the TenetX CLI"
   homepage "https://tenetx.ai"
-  version "0.4.27"
+  version "0.4.28"
 
   depends_on "python3"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/TenetxAI/homebrew-tap/releases/download/v0.4.27/tenetx_darwin_amd64.tar.gz"
-      sha256 "239ba767b67a0d1f23085e7c139267b4ec576a7c372c2c6db516570eb82e56ac"
+      url "https://github.com/TenetxAI/homebrew-tap/releases/download/v0.4.28/tenetx_darwin_amd64.tar.gz"
+      sha256 "97d660d155255664053c8890375c3c6833d29bad6cac44f85c5b2f529edd0e89"
 
       define_method(:install) do
         bin.install "tenetx"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/TenetxAI/homebrew-tap/releases/download/v0.4.27/tenetx_darwin_arm64.tar.gz"
-      sha256 "8b273b589424a40e5cc8c63286f7d58920ab075306389743f532e50dedc9c758"
+      url "https://github.com/TenetxAI/homebrew-tap/releases/download/v0.4.28/tenetx_darwin_arm64.tar.gz"
+      sha256 "f73dd073259f6dd4c6260c4a39f69837ffc5f4342f87b60b31ab79bbe798eb10"
 
       define_method(:install) do
         bin.install "tenetx"
@@ -30,15 +30,15 @@ class Tenetx < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/TenetxAI/homebrew-tap/releases/download/v0.4.27/tenetx_linux_amd64.tar.gz"
-      sha256 "f7fdb837c2368c6e2bd0489acb4dc1161af13d55296afe3eda37615c6d709865"
+      url "https://github.com/TenetxAI/homebrew-tap/releases/download/v0.4.28/tenetx_linux_amd64.tar.gz"
+      sha256 "45d86ea3b52bf1d3451625b6bc4b67d245bd59f778cd1fcacc5405ddd9ba74f7"
       define_method(:install) do
         bin.install "tenetx"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/TenetxAI/homebrew-tap/releases/download/v0.4.27/tenetx_linux_arm64.tar.gz"
-      sha256 "f1f5df8dbc9a845d41a350c7deb4f2c01fdee7bdcf14acd4dd5d5e070216ee0f"
+      url "https://github.com/TenetxAI/homebrew-tap/releases/download/v0.4.28/tenetx_linux_arm64.tar.gz"
+      sha256 "8e4e21db1b5e1222da4663bb588de5804e46158f2350d982ea03eb73738c86da"
       define_method(:install) do
         bin.install "tenetx"
       end
